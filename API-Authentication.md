@@ -8,7 +8,7 @@ To sign in to the API, the client App should request an Access Token from the qe
 * **Authorization (header):** HTTP Basic Authentication (see note below)
 * **Body:**
     * **grant_type:** `client_credentials`
-    * **scope:** _Scope registered by qedi_
+    * **scope:** `hub2_api`
 
 **Example Request**
 ```
