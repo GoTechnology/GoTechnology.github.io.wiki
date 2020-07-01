@@ -16,7 +16,7 @@ POST https://id.qedi.co.uk/connect/token
 Content-Type: application/x-www-form-urlencoded
 Authorization: Basic dXNlcjpzZWNyZXQ=
 
-grant_type=client_credentials&scope=MyInstance_API
+grant_type=client_credentials&scope=hub2_api
 ```
 **Example Response**
 ```
