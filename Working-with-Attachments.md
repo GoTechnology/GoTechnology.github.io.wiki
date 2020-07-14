@@ -11,7 +11,7 @@ First send the details of the Attachment which creates the record and marks it w
 
 **Request**
 ```
-POST https://my-instance.qedi.co.uk/api/Drawing/DRG001/Attachment
+POST https://my-instance.gotechnology.online/api/Drawing/DRG001/Attachment
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
@@ -24,7 +24,7 @@ X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 **Response**
 ```
 201 Created
-Location: https://my-instance.qedi.co.uk/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File
+Location: https://my-instance.gotechnology.online/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File
 
 {
   "ID": "63432d55-d541-4879-b4cc-9a6b4bb800a8",  
@@ -34,7 +34,7 @@ Location: https://my-instance.qedi.co.uk/api/Attachment/63432d55-d541-4879-b4cc-
   "FileExtension": null,
   "FileStatus": "Pending",
   "DownloadUri": null,
-  "UploadUri": "https://my-instance.qedi.co.uk/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File"
+  "UploadUri": "https://my-instance.gotechnology.online/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File"
 }
 ```
 
@@ -48,7 +48,7 @@ The following request headers are especially important when uploading files:
 
 **Request**
 ```
-PUT https://my-instance.qedi.co.uk/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File
+PUT https://my-instance.gotechnology.online/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/pdf
 Content-Length: 33104
