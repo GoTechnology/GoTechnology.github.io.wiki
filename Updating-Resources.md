@@ -3,7 +3,7 @@ To update a resource, use the HTTP `PATCH` Method. The API uses the JSON Patch s
 ### Example - Updating a Drawing
 **Request**
 ```
-PATCH https://my-instance.qedi.co.uk/api/Drawing/DG-1498A
+PATCH https://my-instance.gotechnology.online/api/Drawing/DG-1498A
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
@@ -24,7 +24,7 @@ JSON Patch can also be used to carry out other operations on records, such as co
 
 **Request**
 ```
-PATCH https://my-instance.qedi.co.uk/api/JobCard/JC123
+PATCH https://my-instance.gotechnology.online/api/JobCard/JC123
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
@@ -44,7 +44,7 @@ JSON Patch can remove items from a list if the request contains the position of 
 In order to ensure the validity of the item you are removing, we recommend you use the 'Test' operation when patching list data. In the following example, if the value of the sub system is not equal to Sy01, the remove operation will not be carried out. An important thing to note is that you can have more than one Test operation in a single patch payload, but if any one of those Tests fail, then the entire Patch will not be applied.
 **Request**
 ```
-PATCH https://my-instance.qedi.co.uk/api/Tag/Tag01
+PATCH https://my-instance.gotechnology.online/api/Tag/Tag01
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
@@ -65,7 +65,7 @@ JSON Patch can insert items into an list. When adding, you can use the "-" chara
 
 **Request**
 ```
-PATCH https://my-instance.qedi.co.uk/api/Tag/Tag01
+PATCH https://my-instance.gotechnology.online/api/Tag/Tag01
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
@@ -84,7 +84,7 @@ JSON Patch can replace an item in a list if the request contains the position of
 
 **Request**
 ```
-PATCH https://my-instance.qedi.co.uk/api/Tag/Tag01
+PATCH https://my-instance.gotechnology.online/api/Tag/Tag01
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
