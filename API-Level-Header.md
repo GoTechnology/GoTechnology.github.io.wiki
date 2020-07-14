@@ -12,7 +12,7 @@ The ID can then be added to requests, as the header `X-GoTechnology-Level`.
 
 **Request**
 ```
-GET https://my-instance.qedi.co.uk/api/Discipline/E
+GET https://my-instance.gotechnology.online/api/Discipline/E
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Accept: application/json
 X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
