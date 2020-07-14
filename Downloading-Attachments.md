@@ -25,7 +25,7 @@ To download the file, make a GET request to the Download URI:
 GET https://my-instance.gotechnology.online/api/Attachment/63432d55-d541-4879-b4cc-9a6b4bb800a8/File
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Accept: application/json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 ```
 **Response**
 ```
