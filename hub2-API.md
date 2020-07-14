@@ -2,7 +2,7 @@ Our REST API allows you to view, create or edit data within hub2 including refer
 
 The API is documented using Swagger, and you can learn more about the supported resources at the URL `/swagger` on each instance of hub2. For example, if your hub2 instance is `myinstance.qedi.co.uk`, the API documentation will be available at:
 
-`https://myinstance.qedi.co.uk/swagger`
+`https://my-instance.gotechnology.online/swagger`
 
 The following topics will help you get up and running:
 
