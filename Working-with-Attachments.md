@@ -14,7 +14,7 @@ First send the details of the Attachment which creates the record and marks it w
 POST https://my-instance.gotechnology.online/api/Drawing/DRG001/Attachment
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 {
   "FileName": "My new Attachment",
@@ -52,7 +52,7 @@ PUT https://my-instance.gotechnology.online/api/Attachment/63432d55-d541-4879-b4
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/pdf
 Content-Length: 33104
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 <Binary File contents>
 ```
 
