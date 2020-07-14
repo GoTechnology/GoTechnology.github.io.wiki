@@ -5,7 +5,7 @@ Once the record has been successfully created, the API will return a `Location` 
 ### Example - Creating a Drawing
 **Request**
 ```
-POST https://my-instance.qedi.co.uk/api/Drawing
+POST https://my-instance.gotechnology.online/api/Drawing
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
@@ -24,7 +24,7 @@ X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 **Response**
 ```
 201 Created
-Location: https://my-instance.qedi.co.uk/api/Drawing/My%20new%20Drawing
+Location: https://my-instance.gotechnology.online/api/Drawing/My%20new%20Drawing
 
 {
   "Name": "My new Drawing",
