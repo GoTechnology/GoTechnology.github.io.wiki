@@ -9,7 +9,7 @@ To find individual items, the name is appended to the collection name.
 ### Example - Getting a Discipline by Name
 **Request**
 ```
-GET https://my-instance.qedi.co.uk/api/Discipline/E
+GET https://my-instance.gotechnology.online/api/Discipline/E
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Accept: application/json
 X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
