@@ -8,7 +8,7 @@ Once the record has been successfully created, the API will return a `Location` 
 POST https://my-instance.gotechnology.online/api/Drawing
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 {
   "Name": "My new Drawing",
