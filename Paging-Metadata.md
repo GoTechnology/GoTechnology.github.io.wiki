@@ -19,9 +19,9 @@ The model contains the following data:
 In addition to the Pagination Header, the API also returns a set of links which can be used by automated clients to get the location of Next/Previous results pages (where appropriate), as well as the First and Last pages of results. For example:
 
 ```
-<https://my-instance.qedi.co.uk/api/TagITR?ps=100&p=2>; rel="prev",
-<https://my-instance.qedi.co.uk/api/TagITR?ps=100&p=4>; rel="next", 
-<https://my-instance.qedi.co.uk/api/TagITR?ps=100&p=1>; rel="first",
-<https://my-instance.qedi.co.uk/api/TagITR?ps=100&p=37>; rel="last"
+<https://my-instance.gotechnology.online/api/TagITR?ps=100&p=2>; rel="prev",
+<https://my-instance.gotechnology.online/api/TagITR?ps=100&p=4>; rel="next", 
+<https://my-instance.gotechnology.online/api/TagITR?ps=100&p=1>; rel="first",
+<https://my-instance.gotechnology.online/api/TagITR?ps=100&p=37>; rel="last"
 ```
 This information might also be useful for clients dynamically generating user interfaces based on the results, and is based on [RFC 5988](https://tools.ietf.org/html/rfc5988#section-5).
