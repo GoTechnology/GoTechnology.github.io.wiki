@@ -12,7 +12,7 @@ To find individual items, the name is appended to the collection name.
 GET https://my-instance.gotechnology.online/api/Discipline/E
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Accept: application/json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 ```
 
 **Response**
