@@ -6,7 +6,7 @@ To update a resource, use the HTTP `PATCH` Method. The API uses the JSON Patch s
 PATCH https://my-instance.gotechnology.online/api/Drawing/DG-1498A
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 [
     {"op":"replace", "path":"Revision", "value":"B"},
@@ -27,7 +27,7 @@ JSON Patch can also be used to carry out other operations on records, such as co
 PATCH https://my-instance.gotechnology.online/api/JobCard/JC123
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 [
     { "op": "copy", "from": "StartDate", "path": "EndDate" }
@@ -47,7 +47,7 @@ In order to ensure the validity of the item you are removing, we recommend you u
 PATCH https://my-instance.gotechnology.online/api/Tag/Tag01
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 [
     { "op": "test", "path": "SubSystems/0", value:"Sy01" }
@@ -68,7 +68,7 @@ JSON Patch can insert items into an list. When adding, you can use the "-" chara
 PATCH https://my-instance.gotechnology.online/api/Tag/Tag01
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 [
     { "op": "add", "path": "SubSystems/-", "value": "AL-045-502" }
@@ -87,7 +87,7 @@ JSON Patch can replace an item in a list if the request contains the position of
 PATCH https://my-instance.gotechnology.online/api/Tag/Tag01
 Authorization: Bearer eyJhbGciOiJSUzI1Ni...
 Content-Type: application/json-patch+json
-X-qedi-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
+X-GoTechnology-Level: dcf8dfb9-731f-4b35-b51a-1813d76bd54e
 
 [
     { "op": "replace", "path": "SubSystems/0", "value": "AL-045-501" }
