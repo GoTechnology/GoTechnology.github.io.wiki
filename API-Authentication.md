@@ -1,6 +1,8 @@
-The hub2 REST API uses the OAuth2 protocol to control access, which ensures that authorised Apps only have access to a pre-defined subset of data without the need for the server to manage user credentials. At present, the only authentication flow supported by hub2 is the Client Credentials flow which is designed for Machine-Machine communication and requires that a client App is capable of maintaining a secret key.
+The hub2 REST API uses OAuth2 authentication to control access, which ensures that only authorised Apps and Users can use the API, and that access is restricted to a pre-defined subset of data. Each API request must include a Bearer token within the header of the request which must first be obtained from the GoTechnology ID Server. There are two supported flows for obtaining Access Tokens, the choice of which depends on the type of App registered with GoTechnology Support.
 
-To sign in to the API, the client App should request an Access Token from the qedi Identity Provider by sending a POST request to the Token Endpoint with the following parameters:
+## Signing in with a Machine App
+
+To sign in to the API as a Machine App, the client should request an Access Token from the qedi Identity Provider by sending a POST request to the Token Endpoint with the following parameters:
 
 * **URI:** `https://id.qedi.co.uk/connect/token`
 * **Method:** `POST`
