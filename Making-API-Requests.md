@@ -12,6 +12,7 @@ Each endpoint supports one or more HTTP verbs which are used to carry out a part
 * **GET** - Reads a record, or a collection of records
 * **POST** - Creates a record
 * **PATCH** - Updates a record
+* **PUT** - Replaces a record
 * **DELETE** - Deletes a record
 
 To learn more about each type of action supported by the API, see the following links:
