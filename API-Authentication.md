@@ -1,4 +1,4 @@
-The hub2 REST API uses OAuth2 authentication to control access, which ensures that only authorised Apps and Users can use the API, and that access is restricted to a pre-defined subset of data. Each API request must include a Bearer token within the header of the request which must first be obtained from the GoTechnology ID Server. There are two supported flows for obtaining Access Tokens, the choice of which depends on the type of App registered with GoTechnology Support.
+The hub2 REST API uses OAuth2 authentication to control access, which ensures that only authorised Apps and Users can use the API, and that access is restricted to a pre-defined subset of data. Each API request must include a Bearer token within the header of the request which must first be obtained from the GoTechnology ID Server. There are two supported flows for obtaining Access Tokens, the choice of which depends on the type of App [registered with GoTechnology Support](https://github.com/GoTechnology/GoTechnology.github.io/wiki/Registering-Your-App).
 
 ## Signing in with a Machine App
 
