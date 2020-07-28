@@ -39,9 +39,9 @@ Many API Client libraries will automatically handle HTTP Basic Authentication, h
 ## Signing in with a User App
 User Apps authenticate using the OAuth2 Authorization Code flow, and are intended for situations where a user will sign in to a device which then queries the API, for example mobile apps.
 
-The sequence of requests and responses for the Authorization Code flow are more complicated than the Machine App example above, however a good description [can be found here](https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type). Since the primary use-case for this authentication flow is intended to be User Apps (which are usually unable to securely store a secret), it is necessary for API Clients to use the [PKCE extension](https://www.oauth.com/oauth2-servers/pkce/) to help protect the Access Key during the code exchange process.
+The sequence of requests and responses for the Authorization Code flow are more complicated than the Machine App example above, however a good description [can be found here](https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type). Since the primary use-case for this authentication flow is intended to be Mobile Apps (which are usually unable to securely store a secret), it is necessary for API Clients to use the [PKCE extension](https://www.oauth.com/oauth2-servers/pkce/) to help protect the Access Token request during the code exchange process.
 
-In most cases, it is recommended that developers use a well established 3rd Party library to handle this authentication flow, such as [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient.Samples) for .Net. Most development frameworks have libraries for OAuth2 authentication, which handle the interactions with an Identity Provider, and these should be used where possible.
+In most cases, it is recommended that developers use a well established 3rd Party library to handle this authentication flow, such as [IdentityModel.OidcClient](https://github.com/IdentityModel/IdentityModel.OidcClient.Samples) for .Net. Most development frameworks have libraries for OAuth2 authentication, which handle all of the interactions with an Identity Provider, and these should be used where possible.
 
 ***
 
